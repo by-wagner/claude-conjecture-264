@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Cite this analysis and the original hypothesis separately. See docs/literature.md."
+title: "An independent computational test of Claude Conjecture 264 in RefSeq bacteriophages"
+type: software
+authors:
+  - family-names: "Santos"
+    given-names: "Wagner"
+    website: "https://github.com/by-wagner"
+version: "0.1.0"
+license: MIT
+abstract: >-
+  I tested one prediction from Anthropic’s Claude Conjecture #264 in 4,952 public phage genomes from RefSeq release 238. I excluded 1,113 genomes with a possible protective partner. All 45 candidate carriers of PF24579 had zero copies of CCWGG, compared with 283 of 3,794 noncarriers. Under the rule I set in advance, a genome counts as depleted if it has at most 10% of the expected copies. All 45 candidates and 692 of 3,794 noncarriers met that threshold. Only two groups contained a candidate and a close relative without the marker. Both relatives also had zero copies. These comparisons leave open how much shared ancestry explains and whether the predicted enzyme cuts CCWGG.
+keywords:
+  - bacteriophages
+  - comparative genomics
+  - reproducibility
+  - Claude Conjectures
+  - RefSeq
+  - PF24579
+references:
+  - type: generic
+    title: "Phages may encode solitary restriction enzymes that target sites missing from their own genomes"
+    authors:
+      - name: "Claude"
+    publisher:
+      name: "Anthropic"
+    version: "2"
+    year: 2026
+    url: "https://conjectures.claude.com/c/264"

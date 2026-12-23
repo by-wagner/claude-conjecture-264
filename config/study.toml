@@ -1,0 +1,39 @@
+# Fixed before examining any real genome or protein match.
+[study]
+refseq_release = 238
+pfam_release = "38.2"
+family = "PF24579"
+methylases = ["PF00145", "PF01555", "PF02086", "PF02384"]
+target = "CCWGG"
+controls = ["CATG", "CCGG", "GATC"]
+depletion = 0.10
+minimum_expected = 10.0
+minimum_identity = 0.85
+minimum_coverage = 0.70
+sensitivity_identity = [0.90, 0.95]
+alpha = 0.05
+compression = 30
+marker_compression = 200
+screen = 0.80
+protein_block = 10000
+threads = 2
+
+[[files]]
+url = "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/viral.1.1.genomic.fna.gz"
+md5 = "47bf0b19b91d3826fb9cb9357b5df81f"
+size = 178260844
+
+[[files]]
+url = "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/viral.1.protein.faa.gz"
+md5 = "81c357d80e9ed5e0efd5bd40f7e51d2a"
+size = 107365470
+
+[[files]]
+url = "https://ftp.ncbi.nlm.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz"
+md5 = "41447b45db95120d9f2f51a3391cdb8c"
+size = 455828405
+
+[[files]]
+url = "https://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam38.2/Pfam-A.hmm.gz"
+md5 = "7ab3c4e215d0daaea3004e37c4e24f8a"
+size = 418160514

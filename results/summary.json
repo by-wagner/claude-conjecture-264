@@ -1,0 +1,121 @@
+{
+  "refseq_release": 238,
+  "pfam_release": "38.2",
+  "family": "PF24579",
+  "target": "CCWGG",
+  "alpha": 0.05,
+  "depletion": 0.1,
+  "records": 19641,
+  "excluded": {
+    "outside_class": 14135,
+    "organism_name": 99,
+    "not_complete": 248,
+    "ambiguous": 203,
+    "non_dna": 2,
+    "no_proteins": 2
+  },
+  "status": {
+    "noncarrier": 3794,
+    "possible_partner": 1113,
+    "carrier": 45
+  },
+  "arms": {
+    "carrier": {
+      "CCWGG": {
+        "genomes": 45,
+        "scorable": 45,
+        "depleted": 45,
+        "absent": 45
+      },
+      "CATG": {
+        "genomes": 45,
+        "scorable": 45,
+        "depleted": 0,
+        "absent": 0
+      },
+      "CCGG": {
+        "genomes": 45,
+        "scorable": 45,
+        "depleted": 0,
+        "absent": 0
+      },
+      "GATC": {
+        "genomes": 45,
+        "scorable": 45,
+        "depleted": 0,
+        "absent": 0
+      }
+    },
+    "noncarrier": {
+      "CCWGG": {
+        "genomes": 3794,
+        "scorable": 3794,
+        "depleted": 692,
+        "absent": 283
+      },
+      "CATG": {
+        "genomes": 3794,
+        "scorable": 3794,
+        "depleted": 15,
+        "absent": 3
+      },
+      "CCGG": {
+        "genomes": 3794,
+        "scorable": 3794,
+        "depleted": 174,
+        "absent": 99
+      },
+      "GATC": {
+        "genomes": 3794,
+        "scorable": 3794,
+        "depleted": 671,
+        "absent": 232
+      }
+    }
+  },
+  "links": 22950,
+  "trials": [
+    {
+      "identity": 0.85,
+      "groups": 1366,
+      "carrier_groups": 3,
+      "selected": 2,
+      "retained": 2,
+      "discordant": 0,
+      "both": 2,
+      "carrier_only": 0,
+      "control_only": 0,
+      "neither": 0,
+      "difference": 0.0,
+      "p_value": null
+    },
+    {
+      "identity": 0.9,
+      "groups": 1470,
+      "carrier_groups": 3,
+      "selected": 2,
+      "retained": 2,
+      "discordant": 0,
+      "both": 2,
+      "carrier_only": 0,
+      "control_only": 0,
+      "neither": 0,
+      "difference": 0.0,
+      "p_value": null
+    },
+    {
+      "identity": 0.95,
+      "groups": 2036,
+      "carrier_groups": 4,
+      "selected": 2,
+      "retained": 2,
+      "discordant": 0,
+      "both": 2,
+      "carrier_only": 0,
+      "control_only": 0,
+      "neither": 0,
+      "difference": 0.0,
+      "p_value": null
+    }
+  ]
+}

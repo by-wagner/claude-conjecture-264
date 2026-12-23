@@ -1,0 +1,20 @@
+[project]
+name = "claude-conjecture-264"
+version = "0.1.0"
+description = "Independent statistical test of Claude Conjecture 264"
+requires-python = ">=3.13"
+dependencies = [
+    "biopython>=1.89",
+    "pyhmmer>=0.12.3",
+    "pyskani>=0.3.0",
+]
+
+[dependency-groups]
+dev = ["hypothesis", "mypy", "ruff"]
+
+[tool.mypy]
+strict = true
+mypy_path = "src"
+
+[tool.ruff.lint]
+extend-select = ["I", "B", "UP"]
